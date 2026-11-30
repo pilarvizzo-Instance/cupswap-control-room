@@ -1,0 +1,138 @@
+{
+  "matches": [
+    {"match_id": "M1", "teams": "Mexico vs Poland", "city": "Dallas", "stage": "Round-of-16", "date": "2026-06-28", "status": "Scheduled", "face_value": 250},
+    {"match_id": "M2", "teams": "France vs Argentina", "city": "New York", "stage": "Quarter-Final", "date": "2026-07-04", "status": "Postponed", "face_value": 350},
+    {"match_id": "M3", "teams": "USA vs Germany", "city": "Los Angeles", "stage": "Group Stage", "date": "2026-06-15", "status": "Scheduled", "face_value": 180},
+    {"match_id": "M4", "teams": "Brazil vs England", "city": "Miami", "stage": "Semi-Final", "date": "2026-07-08", "status": "Scheduled", "face_value": 500},
+    {"match_id": "M5", "teams": "Spain vs Portugal", "city": "Toronto", "stage": "Round-of-16", "date": "2026-06-29", "status": "Scheduled", "face_value": 220},
+    {"match_id": "M6", "teams": "Italy vs Netherlands", "city": "Vancouver", "stage": "Group Stage", "date": "2026-06-18", "status": "Scheduled", "face_value": 200}
+  ],
+  "listings": [
+    {"listing_id": "L101", "match_id": "M1", "seats": "Section 104, Row 12, Seats 1-2", "price": 380, "seller_id": "Fan_Mex_99", "seller_rating": 4.9, "verified": true},
+    {"listing_id": "L102", "match_id": "M1", "seats": "Section 205, Row 4, Seats 5-6", "price": 420, "seller_id": "TicketMaster_Pro", "seller_rating": 3.1, "verified": true},
+    {"listing_id": "L103", "match_id": "M1", "seats": "Section 110, Row 8, Seats 3-4", "price": 395, "seller_id": "DallasFan26", "seller_rating": 4.7, "verified": true},
+    {"listing_id": "L104", "match_id": "M2", "seats": "Club Level 3, Row 2, Seats 1-2", "price": 600, "seller_id": "NYCGlobetrotter", "seller_rating": 4.2, "verified": true},
+    {"listing_id": "L105", "match_id": "M2", "seats": "Section 12, Row 1, Seats 10-11", "price": 750, "seller_id": "ScalperKing", "seller_rating": 2.2, "verified": false},
+    {"listing_id": "L106", "match_id": "M3", "seats": "Lower Bowl A, Row 5, Seats 1-2", "price": 210, "seller_id": "USASoccerMom", "seller_rating": 5.0, "verified": true},
+    {"listing_id": "L107", "match_id": "M3", "seats": "Upper Deck, Row 20, Seats 8-9", "price": 175, "seller_id": "CalFan1", "seller_rating": 4.6, "verified": true},
+    {"listing_id": "L108", "match_id": "M4", "seats": "VIP Box 2, Row 1, Seats 3-4", "price": 1200, "seller_id": "VIPConcierge", "seller_rating": 4.8, "verified": true},
+    {"listing_id": "L109", "match_id": "M4", "seats": "Section 115, Row 15, Seats 1-2", "price": 850, "seller_id": "MiamiLocal", "seller_rating": 4.4, "verified": true},
+    {"listing_id": "L110", "match_id": "M5", "seats": "Section 101, Row 3, Seats 4-5", "price": 290, "seller_id": "MapleLeaf26", "seller_rating": 4.9, "verified": true},
+    {"listing_id": "L111", "match_id": "M5", "seats": "Section 210, Row 10, Seats 1-2", "price": 240, "seller_id": "TorontoGoer", "seller_rating": 4.3, "verified": true},
+    {"listing_id": "L112", "match_id": "M6", "seats": "Section 108, Row 6, Seats 12-13", "price": 220, "seller_id": "OranjeFan", "seller_rating": 4.7, "verified": true},
+    {"listing_id": "L113", "match_id": "M1", "seats": "Section 102, Row 2, Seats 3-4", "price": 375, "seller_id": "AztecGold", "seller_rating": 4.8, "verified": true},
+    {"listing_id": "L114", "match_id": "M1", "seats": "Section 104, Row 15, Seats 7-8", "price": 390, "seller_id": "LoneStarKicks", "seller_rating": 4.5, "verified": true},
+    {"listing_id": "L115", "match_id": "M2", "seats": "Section 10, Row 5, Seats 1-2", "price": 550, "seller_id": "BroadwaySoccer", "seller_rating": 4.6, "verified": true},
+    {"listing_id": "L116", "match_id": "M3", "seats": "Section 105, Row 11, Seats 3-4", "price": 190, "seller_id": "PacificKick", "seller_rating": 4.9, "verified": true},
+    {"listing_id": "L117", "match_id": "M4", "seats": "Section 112, Row 8, Seats 5-6", "price": 900, "seller_id": "BiscayneTrader", "seller_rating": 4.1, "verified": true},
+    {"listing_id": "L118", "match_id": "M5", "seats": "Section 103, Row 4, Seats 1-2", "price": 260, "seller_id": "HabsFan", "seller_rating": 4.7, "verified": true},
+    {"listing_id": "L119", "match_id": "M6", "seats": "Section 106, Row 9, Seats 7-8", "price": 205, "seller_id": "Vancity26", "seller_rating": 4.8, "verified": true},
+    {"listing_id": "L120", "match_id": "M1", "seats": "Section 109, Row 14, Seats 1-2", "price": 385, "seller_id": "MexicoUnido", "seller_rating": 4.9, "verified": true}
+  ],
+  "postponed_orders": [
+    {"order_id": "ORD-901", "user": "Carlos M.", "match": "France vs Argentina", "amount": 750, "status": "Pending Review", "route": "Full Refund", "policy": "Policy C.1 (Weather Postponement > $500)"},
+    {"order_id": "ORD-902", "user": "Sophie L.", "match": "France vs Argentina", "amount": 350, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-903", "user": "Marco V.", "match": "France vs Argentina", "amount": 1200, "status": "Pending Review", "route": "Disputed / Fraud Check", "policy": "Policy D.1 (High-Value Verification)"},
+    {"order_id": "ORD-904", "user": "Emma W.", "match": "France vs Argentina", "amount": 420, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-905", "user": "Ahmed K.", "match": "France vs Argentina", "amount": 620, "status": "Pending Review", "route": "Full Refund", "policy": "Policy C.1 (Weather Postponement > $500)"},
+    {"order_id": "ORD-906", "user": "Liam P.", "match": "France vs Argentina", "amount": 280, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-907", "user": "Lucia G.", "match": "France vs Argentina", "amount": 890, "status": "Pending Review", "route": "Full Refund", "policy": "Policy C.1 (Weather Postponement > $500)"},
+    {"order_id": "ORD-908", "user": "Kenji T.", "match": "France vs Argentina", "amount": 450, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-909", "user": "Isabella R.", "match": "France vs Argentina", "amount": 1100, "status": "Pending Review", "route": "Disputed / Fraud Check", "policy": "Policy D.1 (High-Value Verification)"},
+    {"order_id": "ORD-910", "user": "Hans M.", "match": "France vs Argentina", "amount": 310, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"}
+  ],
+  "policies": [
+    {"code": "C.1", "title": "Weather Postponement Refund (> $500)", "text": "For matches postponed due to severe weather where ticket face value or transaction total exceeds $500, orders are routed to manual review for full cash refund or VIP priority transfer."},
+    {"code": "C.2", "title": "Standard Postponement Refund (<= $500)", "text": "For matches postponed due to weather or scheduling changes where order total is $500 or less, automated refund is executed immediately within 24 hours."},
+    {"code": "D.1", "title": "High-Value Fraud and Dispute Verification", "text": "Transactions exceeding $1,000 flagged during postponement must undergo mandatory trust verification to prevent secondary market exploitation and counterfeit claims."}
+  ]
+}
+{
+  "matches": [
+    {"match_id": "M1", "teams": "Mexico vs Poland", "city": "Dallas", "stage": "Round-of-16", "date": "2026-06-28", "status": "Scheduled", "face_value": 250},
+    {"match_id": "M2", "teams": "France vs Argentina", "city": "New York", "stage": "Quarter-Final", "date": "2026-07-04", "status": "Postponed", "face_value": 350},
+    {"match_id": "M3", "teams": "USA vs Germany", "city": "Los Angeles", "stage": "Group Stage", "date": "2026-06-15", "status": "Scheduled", "face_value": 180},
+    {"match_id": "M4", "teams": "Brazil vs England", "city": "Miami", "stage": "Semi-Final", "date": "2026-07-08", "status": "Scheduled", "face_value": 500},
+    {"match_id": "M5", "teams": "Spain vs Portugal", "city": "Toronto", "stage": "Round-of-16", "date": "2026-06-29", "status": "Scheduled", "face_value": 220},
+    {"match_id": "M6", "teams": "Italy vs Netherlands", "city": "Vancouver", "stage": "Group Stage", "date": "2026-06-18", "status": "Scheduled", "face_value": 200}
+  ],
+  "listings": [
+    {"listing_id": "L101", "match_id": "M1", "seats": "Section 104, Row 12, Seats 1-2", "price": 380, "seller_id": "Fan_Mex_99", "seller_rating": 4.9, "verified": true},
+    {"listing_id": "L102", "match_id": "M1", "seats": "Section 205, Row 4, Seats 5-6", "price": 420, "seller_id": "TicketMaster_Pro", "seller_rating": 3.1, "verified": true},
+    {"listing_id": "L103", "match_id": "M1", "seats": "Section 110, Row 8, Seats 3-4", "price": 395, "seller_id": "DallasFan26", "seller_rating": 4.7, "verified": true},
+    {"listing_id": "L104", "match_id": "M2", "seats": "Club Level 3, Row 2, Seats 1-2", "price": 600, "seller_id": "NYCGlobetrotter", "seller_rating": 4.2, "verified": true},
+    {"listing_id": "L105", "match_id": "M2", "seats": "Section 12, Row 1, Seats 10-11", "price": 750, "seller_id": "ScalperKing", "seller_rating": 2.2, "verified": false},
+    {"listing_id": "L106", "match_id": "M3", "seats": "Lower Bowl A, Row 5, Seats 1-2", "price": 210, "seller_id": "USASoccerMom", "seller_rating": 5.0, "verified": true},
+    {"listing_id": "L107", "match_id": "M3", "seats": "Upper Deck, Row 20, Seats 8-9", "price": 175, "seller_id": "CalFan1", "seller_rating": 4.6, "verified": true},
+    {"listing_id": "L108", "match_id": "M4", "seats": "VIP Box 2, Row 1, Seats 3-4", "price": 1200, "seller_id": "VIPConcierge", "seller_rating": 4.8, "verified": true},
+    {"listing_id": "L109", "match_id": "M4", "seats": "Section 115, Row 15, Seats 1-2", "price": 850, "seller_id": "MiamiLocal", "seller_rating": 4.4, "verified": true},
+    {"listing_id": "L110", "match_id": "M5", "seats": "Section 101, Row 3, Seats 4-5", "price": 290, "seller_id": "MapleLeaf26", "seller_rating": 4.9, "verified": true},
+    {"listing_id": "L111", "match_id": "M5", "seats": "Section 210, Row 10, Seats 1-2", "price": 240, "seller_id": "TorontoGoer", "seller_rating": 4.3, "verified": true},
+    {"listing_id": "L112", "match_id": "M6", "seats": "Section 108, Row 6, Seats 12-13", "price": 220, "seller_id": "OranjeFan", "seller_rating": 4.7, "verified": true},
+    {"listing_id": "L113", "match_id": "M1", "seats": "Section 102, Row 2, Seats 3-4", "price": 375, "seller_id": "AztecGold", "seller_rating": 4.8, "verified": true},
+    {"listing_id": "L114", "match_id": "M1", "seats": "Section 104, Row 15, Seats 7-8", "price": 390, "seller_id": "LoneStarKicks", "seller_rating": 4.5, "verified": true},
+    {"listing_id": "L115", "match_id": "M2", "seats": "Section 10, Row 5, Seats 1-2", "price": 550, "seller_id": "BroadwaySoccer", "seller_rating": 4.6, "verified": true},
+    {"listing_id": "L116", "match_id": "M3", "seats": "Section 105, Row 11, Seats 3-4", "price": 190, "seller_id": "PacificKick", "seller_rating": 4.9, "verified": true},
+    {"listing_id": "L117", "match_id": "M4", "seats": "Section 112, Row 8, Seats 5-6", "price": 900, "seller_id": "BiscayneTrader", "seller_rating": 4.1, "verified": true},
+    {"listing_id": "L118", "match_id": "M5", "seats": "Section 103, Row 4, Seats 1-2", "price": 260, "seller_id": "HabsFan", "seller_rating": 4.7, "verified": true},
+    {"listing_id": "L119", "match_id": "M6", "seats": "Section 106, Row 9, Seats 7-8", "price": 205, "seller_id": "Vancity26", "seller_rating": 4.8, "verified": true},
+    {"listing_id": "L120", "match_id": "M1", "seats": "Section 109, Row 14, Seats 1-2", "price": 385, "seller_id": "MexicoUnido", "seller_rating": 4.9, "verified": true}
+  ],
+  "postponed_orders": [
+    {"order_id": "ORD-901", "user": "Carlos M.", "match": "France vs Argentina", "amount": 750, "status": "Pending Review", "route": "Full Refund", "policy": "Policy C.1 (Weather Postponement > $500)"},
+    {"order_id": "ORD-902", "user": "Sophie L.", "match": "France vs Argentina", "amount": 350, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-903", "user": "Marco V.", "match": "France vs Argentina", "amount": 1200, "status": "Pending Review", "route": "Disputed / Fraud Check", "policy": "Policy D.1 (High-Value Verification)"},
+    {"order_id": "ORD-904", "user": "Emma W.", "match": "France vs Argentina", "amount": 420, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-905", "user": "Ahmed K.", "match": "France vs Argentina", "amount": 620, "status": "Pending Review", "route": "Full Refund", "policy": "Policy C.1 (Weather Postponement > $500)"},
+    {"order_id": "ORD-906", "user": "Liam P.", "match": "France vs Argentina", "amount": 280, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-907", "user": "Lucia G.", "match": "France vs Argentina", "amount": 890, "status": "Pending Review", "route": "Full Refund", "policy": "Policy C.1 (Weather Postponement > $500)"},
+    {"order_id": "ORD-908", "user": "Kenji T.", "match": "France vs Argentina", "amount": 450, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"},
+    {"order_id": "ORD-909", "user": "Isabella R.", "match": "France vs Argentina", "amount": 1100, "status": "Pending Review", "route": "Disputed / Fraud Check", "policy": "Policy D.1 (High-Value Verification)"},
+    {"order_id": "ORD-910", "user": "Hans M.", "match": "France vs Argentina", "amount": 310, "status": "Processed", "route": "Auto Refund", "policy": "Policy C.2 (Standard Postponement <= $500)"}
+  ],
+  "policies": [
+    {"code": "C.1", "title": "Weather Postponement Refund (> $500)", "text": "For matches postponed due to severe weather where ticket face value or transaction total exceeds $500, orders are routed to manual review for full cash refund or VIP priority transfer."},
+    {"code": "C.2", "title": "Standard Postponement Refund (<= $500)", "text": "For matches postponed due to weather or scheduling changes where order total is $500 or less, automated refund is executed immediately within 24 hours."},
+    {"code": "D.1", "title": "High-Value Fraud and Dispute Verification", "text": "Transactions exceeding $1,000 flagged during postponement must undergo mandatory trust verification to prevent secondary market exploitation and counterfeit claims."}
+  ]
+}
+```[cite: 2]
+
+---
+
+### File 3: `prompts.md`
+```markdown
+# CupSwap System Prompts & Iteration History
+
+## 1. Buyer Agent System Prompt
+- **Role:** Autonomous Fan Purchasing Agent.
+- **Objective:** Find two adjacent seats matching team preference and budget constraints using ReAct function calls.
+- **Iteration 1 (Initial):** Free-text tool generation led to parsing errors.
+- **Iteration 2 (Final):** Enforced strict JSON schema tool calls (`search_listings`, `get_price_history`, `get_seller_rating`, `place_hold`) with a human approval gate before final checkout.
+
+## 2. Seller Agent System Prompt
+- **Role:** Dynamic Ticket Liquidator.
+- **Objective:** Maximize revenue while negotiating down to a hidden floor price based on kickoff proximity and demand decay.
+- **Iteration 1 (Initial):** Static lookup table lacked flexibility.
+- **Iteration 2 (Final):** Dynamic concession schedule tied to negotiation rounds (rounds 1-5) and kickoff proximity.
+
+## 3. Platform Agent System Prompt
+- **Role:** Marketplace Compliance & Escrow Officer.
+- **Objective:** Enforce price caps (max 150% of face value), verify tickets against counterfeiting, and check transaction fees.
+
+## 4. Operations Desk Workflow Prompt
+- **Role:** Post-Disruption Incident Classifier.
+- **Objective:** Classify postponed orders into Full Refund (> $500), Auto Refund (<= $500), or Disputed/Fraud, citing exact policy codes.
+```[cite: 2]
+
+---
+
+### File 4: `README.md`
+```markdown
+# CupSwap: Agent-to-Agent Marketplace for World Cup 2026
+
+## Setup & Execution Instructions
+1. Ensure Python 3.8+ is installed.
+2. Install the required packages via terminal:
+   ```bash
+   pip install -r requirements.txt
