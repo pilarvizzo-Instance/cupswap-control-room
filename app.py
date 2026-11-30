@@ -1,7 +1,7 @@
 import gradio as gr
 import pandas as pd
 import matplotlib.pyplot as plt
-import io
+import os
 
 # --- EMBEDDED MOCK DATA (Self-Contained to bypass JSON loading errors) ---
 MOCK_MATCHES = [
