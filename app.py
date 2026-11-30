@@ -119,6 +119,6 @@ with gr.Blocks(theme=gr.themes.Soft()) as demo:
             scalper_out = gr.Textbox(label="Trust Audit & Quarantine Log", lines=6)
             btn_scalper.click(run_scalper_audit, outputs=[scalper_out])
 
-app.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
+demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
 
 
